@@ -240,6 +240,7 @@ body.fl-skin-root,
     grid-row: 3;
     min-width: 0;
     min-height: 0;
+    scroll-behavior: smooth;
     border: 2px solid rgba(255, 102, 178, 0.55);
     border-radius: 16px;
     background: rgba(18, 12, 36, 0.64);
