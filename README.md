@@ -6,17 +6,17 @@ Community-made CSS skins for **Flying Lyrics** Skin Mode, hosted on GitHub Pages
 
 ```text
 flying-lyrics-skins/
-├── skins.json          # Index fetched by Flying Lyrics
-├── skin-template.css   # Starter template with all CSS variables & DOM classes
-├── skins/              # Community .css files
-│   └── your-skin.css
-└── banners/            # Optional preview images (.jpg / .webp / .png)
-    └── your-skin.jpg
+├── skins.json              # Index fetched by Flying Lyrics
+├── skin-template.css       # Starter template with all CSS variables & DOM classes
+└── skins/                  # One folder per community skin
+    └── your-skin-id/
+        ├── your-skin-id.css
+        └── banner.jpg      # Optional preview image (.jpg / .webp / .png)
 ```
 
 ## Creating a Skin
 
-1. Copy [`skin-template.css`](./skin-template.css) to `skins/<your-skin-id>.css`.
+1. Copy [`skin-template.css`](./skin-template.css) to `skins/<your-skin-id>/<your-skin-id>.css`.
 2. Customize the CSS variables in `:root` and style any of the `.fl-*` classes.
 3. Add a metadata comment at the top of your `.css` file:
    ```css
@@ -35,16 +35,16 @@ flying-lyrics-skins/
 ## Submitting a Skin (Pull Request)
 
 1. Fork this repository.
-2. Add your stylesheet at `skins/<id>.css`.
-3. *(Optional)* Add a compressed banner image at `banners/<id>.jpg` (recommended: landscape, ≤ 200 KB).
+2. Add your stylesheet at `skins/<id>/<id>.css`.
+3. *(Optional)* Add a compressed banner image at `skins/<id>/banner.jpg` (recommended: landscape, ≤ 200 KB).
 4. Add an entry to `skins.json`:
    ```json
    {
      "id": "your-skin-id",
      "name": "Your Skin Name",
      "author": "YourGitHubUsername",
-     "cssUrl": "https://crlyzd.github.io/flying-lyrics-skins/skins/your-skin-id.css",
-     "banner": "https://crlyzd.github.io/flying-lyrics-skins/banners/your-skin-id.jpg"
+     "cssUrl": "https://crlyzd.github.io/flying-lyrics-skins/skins/your-skin-id/your-skin-id.css",
+     "banner": "https://crlyzd.github.io/flying-lyrics-skins/skins/your-skin-id/banner.jpg"
    }
    ```
    - `banner` is optional (omit it if you don't have one).
