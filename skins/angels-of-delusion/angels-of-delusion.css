@@ -121,17 +121,12 @@ body.fl-skin-root,
 .fl-controls-row {
     grid-column: 1;
     grid-row: 2 / 4;
-    min-height: 0;
-    overflow-y: auto;
-    overflow-x: hidden;
-    scrollbar-width: none;
     position: relative;
     z-index: 5;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: space-between;
-    gap: 4px;
     padding: 8px 4px;
     background: rgba(29, 19, 56, 0.88);
     border: 2px solid var(--aod-mint);
@@ -139,21 +134,17 @@ body.fl-skin-root,
     box-shadow: 2px 2px 0 var(--aod-plum), inset 0 0 14px rgba(62, 242, 200, 0.14);
 }
 
-.fl-controls-row::-webkit-scrollbar {
-    display: none;
-}
-
 /* Left-Side 2x2 Utility Keycap Cluster */
 .fl-utility-row {
     grid-column: 1;
     grid-row: 4;
     position: relative;
-    z-index: 10;
+    z-index: 5;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 4px;
     padding: 4px;
-    background: #1d1338;
+    background: rgba(29, 19, 56, 0.88);
     border: 2px solid rgba(255, 102, 178, 0.65);
     border-radius: 10px;
     box-shadow: 2px 2px 0 var(--aod-plum);
@@ -175,7 +166,6 @@ body.fl-skin-root,
 .fl-controls-row .fl-btn {
     width: 44px;
     min-height: 32px;
-    flex-shrink: 0;
 }
 
 .fl-btn:hover {
