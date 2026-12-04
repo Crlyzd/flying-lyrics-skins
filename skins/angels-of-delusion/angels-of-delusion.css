@@ -312,3 +312,53 @@ body.fl-skin-root,
 @keyframes aod-spin {
     to { transform: rotate(360deg); }
 }
+
+/* Compact & Ultra-Short Window Responsiveness */
+@media (max-height: 380px) {
+    .fl-skin-shell {
+        padding: 6px;
+        gap: 5px;
+        grid-template-columns: 54px minmax(0, 1fr);
+    }
+
+    .fl-controls-row {
+        min-height: 0;
+        padding: 5px 3px;
+        gap: 3px;
+    }
+
+    .fl-controls-row .fl-btn-play {
+        width: 44px;
+        height: 36px;
+        border-radius: 10px;
+        background-size: 28px auto, cover;
+    }
+
+    .fl-controls-row .fl-btn:not(.fl-btn-play) {
+        width: 38px;
+        min-height: 23px;
+        height: 23px;
+    }
+
+    .fl-utility-row {
+        padding: 3px;
+        gap: 3px;
+    }
+
+    .fl-utility-row .fl-btn {
+        min-height: 22px;
+        font-size: 8px;
+    }
+}
+
+@media (max-height: 310px) {
+    .fl-controls-row .fl-btn-shuffle,
+    .fl-controls-row .fl-btn-repeat {
+        display: none;
+    }
+
+    .fl-controls-row .fl-btn-play {
+        height: 32px;
+        background-size: 24px auto, cover;
+    }
+}
