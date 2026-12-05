@@ -15,6 +15,7 @@ A step-by-step workflow to design, build, and validate standard W3C CSS skins fo
 - **Validator Script**: [validate-skin.mjs](./scripts/validate-skin.mjs) — zero-dependency Node.js validator matching `skinSanitizer.js` and `skins.json` rules.
 - **Starter Template**: [`../../../skin-template.css`](../../../skin-template.css).
 - **Live Example**: [`../../../skins/angels-of-delusion/angels-of-delusion.css`](../../../skins/angels-of-delusion/angels-of-delusion.css).
+- **Character-Portrait Patterns**: [character-portrait-patterns.md](./references/character-portrait-patterns.md) — WebP asset sizing, `left: auto` + `background-size: auto 98%` full-height portraits, contour-adaptive `margin-right` rows, and `960x536` banners.
 
 ## Step-by-Step Workflow
 
