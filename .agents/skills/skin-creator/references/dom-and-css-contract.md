@@ -74,8 +74,8 @@ Complete reference of the Document PiP DOM shell (`skinDomBuilder.js`, `skinLyri
   </div>
 
   <div id="size-warning" class="fl-size-warning">
-    <strong>Window too small</strong>
-    <span>Resize to view Skin Mode lyrics.</span>
+    <div class="fl-size-warning-pill"><span>Window too small</span></div>
+    <div class="fl-size-warning-sub">Please resize the window to view lyrics properly.</div>
   </div>
 
   <div id="seeker-tooltip" class="fl-seeker-tooltip"></div>
@@ -130,7 +130,10 @@ Complete reference of the Document PiP DOM shell (`skinDomBuilder.js`, `skinLyri
 - `:disabled` — Unavailable control (e.g. Like/Shuffle/Repeat when unsupported by player)
 
 ### Small Window Fallback
-- `@media (max-width: 179px), (max-height: 219px)` displays `.fl-size-warning`.
+- `@media (max-width: 179px), (max-height: 219px)` displays `.fl-size-warning` (pill card matching Document PiP, tinted by `--fl-accent`).
+
+### Performance Tip for Skin Authors
+- Skin Mode keeps full native sharpness and renders live CSS without stripping effects. Go easy on stacking many `backdrop-filter: blur(...)` panels under large `filter: drop-shadow(...)` layers or heavy `@keyframes` so playback stays lightweight.
 
 ---
 
