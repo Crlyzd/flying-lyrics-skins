@@ -121,6 +121,7 @@ Complete reference of the Document PiP DOM shell (`skinDomBuilder.js`, `skinLyri
 - `.is-past` — Lines before the active line
 - `.is-active` — Currently playing line
 - `.is-future` — Upcoming lines
+- `.is-waiting-quote` — Present on the rotating fun quote / stat line rendered when no track is playing
 - `.fl-lyric-romaji:empty`, `.fl-lyric-trans:empty`, `.fl-track-album:empty` — Hidden by default (`display: none`)
 
 ### Buttons (`.fl-btn`)
