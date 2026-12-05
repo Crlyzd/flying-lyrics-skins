@@ -13,6 +13,27 @@
       "author": "curlyzed",
       "cssUrl": "https://crlyzd.github.io/flying-lyrics-skins/skins/sunbringer-zzz/sunbringer-zzz.css",
       "banner": "https://crlyzd.github.io/flying-lyrics-skins/skins/sunbringer-zzz/banner.jpg"
+    },
+    {
+      "id": "sunbringer-zzz-frost",
+      "name": "Sunbringer - Cryo Silver",
+      "author": "curlyzed",
+      "cssUrl": "https://crlyzd.github.io/flying-lyrics-skins/skins/sunbringer-zzz-frost/sunbringer-zzz-frost.css",
+      "banner": "https://crlyzd.github.io/flying-lyrics-skins/skins/sunbringer-zzz-frost/banner.jpg"
+    },
+    {
+      "id": "sunbringer-zzz-flare",
+      "name": "Sunbringer - Hollow Flare",
+      "author": "curlyzed",
+      "cssUrl": "https://crlyzd.github.io/flying-lyrics-skins/skins/sunbringer-zzz-flare/sunbringer-zzz-flare.css",
+      "banner": "https://crlyzd.github.io/flying-lyrics-skins/skins/sunbringer-zzz-flare/banner.jpg"
+    },
+    {
+      "id": "sunbringer-zzz-ivory",
+      "name": "Sunbringer - Marcel Daylight",
+      "author": "curlyzed",
+      "cssUrl": "https://crlyzd.github.io/flying-lyrics-skins/skins/sunbringer-zzz-ivory/sunbringer-zzz-ivory.css",
+      "banner": "https://crlyzd.github.io/flying-lyrics-skins/skins/sunbringer-zzz-ivory/banner.jpg"
     }
   ]
 }
