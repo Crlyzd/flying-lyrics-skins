@@ -6,8 +6,8 @@ Lessons and proven CSS patterns from building character-themed skins (e.g. `sunb
 
 ## 1. Compressing Assets for MV3 Sanitizer Limits
 
-- `skinSanitizer.js` enforces **<= 32,768 chars** per inline `data:image/...` URI and **<= 65,536 bytes (64 KB)** total CSS.
-- **Full-body transparent portraits**: Scale to `~450px` height and encode as lossy WebP with alpha (`ffmpeg` / `cwebp`), targeting **<= 24,000 base64 chars** (`~17 KB` binary).
+- `skinSanitizer.js` enforces **<= 98,304 chars (96 KB)** per inline `data:image/...` URI and **<= 163,840 bytes (160 KB)** total CSS.
+- **Full-body transparent portraits**: Scale to `~900–1000px` height with Lanczos resampling and encode as lossy WebP with alpha + `sharp-yuv` (`magick ... -resize x1000 -filter Lanczos -define webp:method=6 -define webp:use-sharp-yuv=true -quality 82`), targeting **<= 85,000 base64 chars** (`~62 KB` binary) so lines stay crisp on tall PiP windows and HiDPI/scaled monitors.
 - **Emblems / logos**: Scale to `~150–180px` width as WebP, targeting **<= 8,000 base64 chars** (`~5–6 KB` binary).
 - Always clean up temporary `.webp` files after base64-encoding into CSS.
 
@@ -17,24 +17,24 @@ Lessons and proven CSS patterns from building character-themed skins (e.g. `sunb
 
 `skin-base.css` sets `inset: 0;` (`top: 0; right: 0; bottom: 0; left: 0;`) on `.fl-deco-1` and `.fl-deco-2`.
 
-- **Always reset `left: auto;`**: Without `left: auto;`, `left: 0` overrides `right: 0` in LTR when `width` is set, pinning the portrait to the left side behind the lyrics.
-- **Full-height scaling for tall portraits**: For vertical ~1:2 portraits, `background-size: contain;` shrinks the character to fit a narrow column width. Use `background-size: auto 98%;` with a wide container (`width: 68%;`) and `background-position: right bottom;` so the character stands full-height top-to-bottom without clipping hair or accessories.
+- **Avoid narrow `width: 68%` boxes:** Clipping `.fl-deco-2` to `width: 68%` + `left: auto` slices off left-flowing hair or accessories whenever the PiP window is tall and narrow (`W / H` smaller than the portrait's aspect ratio). Instead, span full width (`left: 0; right: 0; width: auto; top: 2%; bottom: 0;`).
+- **Unclipped full-height scaling (`background-size: contain;`):** With `left: 0; right: 0; top: 2%; bottom: 0;` and `background-position: right bottom; background-size: contain;`, the character stands at `98%` height in normal windows and scales down proportionally in ultra-skinny windows without ever slicing hair or sleeves.
 - **Pop-out layering (`z-index: 10`)**: Setting `z-index: 10; pointer-events: none;` lets hair/horn tips overlap UI borders like a 3D pop-out card while keeping every button and lyric clickable.
 
 ```css
 .fl-deco-2 {
     display: block;
     position: absolute;
-    top: 0;
-    right: -6px;
+    top: 2%;
+    right: 0;
     bottom: 0;
-    left: auto;
-    width: 68%;
+    left: 0;
+    width: auto;
     z-index: 10;
     pointer-events: none;
     background-image: var(--sb-portrait);
     background-position: right bottom;
-    background-size: auto 98%;
+    background-size: contain;
     background-repeat: no-repeat;
 }
 ```

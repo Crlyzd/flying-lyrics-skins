@@ -27,9 +27,9 @@ flying-lyrics-skins/
    - Upload to a GitHub Gist and paste the `https://gist.githubusercontent.com/...` raw `.css` URL into **Skins → Community**.
 
 ### Skin Rules & Limits
-- **Max CSS size:** 64 KB
+- **Max CSS size:** 160 KB
 - **Fonts:** `@import url('https://fonts.googleapis.com/css2?...');` is allowed. Other `@import` rules are stripped.
-- **Images inside CSS:** External `url(...)` links are stripped for privacy & Manifest V3 security. Use inline `data:image/...` URIs (≤ 32 KB) if your CSS needs embedded graphics, or use a `banner` image in `skins.json` for the gallery tile.
+- **Images inside CSS:** External `url(...)` links are stripped for privacy & Manifest V3 security. Use inline `data:image/...` URIs (≤ 96 KB) if your CSS needs embedded graphics, or use a `banner` image in `skins.json` for the gallery tile.
 - **No unsafe CSS:** `expression()`, `-moz-binding`, `behavior`, and `<style>` tags are blocked.
 
 ## Submitting a Skin (Pull Request)

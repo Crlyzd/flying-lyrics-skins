@@ -10,7 +10,7 @@ flying-lyrics-skins/
 ├── skin-template.css       # Starter template with all CSS variables & DOM classes
 └── skins/                  # One folder per skin (<id> in kebab-case)
     └── <skin-id>/
-        ├── <skin-id>.css   # Main skin stylesheet (<= 64 KB)
+        ├── <skin-id>.css   # Main skin stylesheet (<= 160 KB)
         └── banner.jpg      # Optional gallery preview image (landscape, <= 200 KB recommended)
 ```
 
@@ -18,14 +18,14 @@ flying-lyrics-skins/
 
 Every skin MUST pass the extension's `skinSanitizer.js` and `popup-skins-community.js` checks:
 
-1. **Max CSS Size**: **64 KB (65,536 bytes)** hard cap. Anything larger is truncated.
+1. **Max CSS Size**: **160 KB (163,840 bytes)** hard cap. Anything larger is truncated.
 2. **Metadata Headers**: Always include at the top of `<skin-id>.css`:
    ```css
    /* @name: Display Name */
    /* @author: AuthorHandle */
    ```
 3. **Allowed `@import` Rules**: Only Google Fonts v2 (`https://fonts.googleapis.com/css2?...`). All other `@import` and `@charset` rules are stripped.
-4. **Allowed `url(...)` References**: External `url(...)` links are stripped for privacy and MV3 security. Only inline `data:image/(svg+xml|png|webp|jpeg)` URIs **<= 32 KB (32,768 chars)** are permitted inside CSS.
+4. **Allowed `url(...)` References**: External `url(...)` links are stripped for privacy and MV3 security. Only inline `data:image/(svg+xml|png|webp|jpeg)` URIs **<= 96 KB (98,304 chars)** are permitted inside CSS.
 5. **Blocked Unsafe CSS**: Never use `expression()`, `-moz-binding:`, `behavior:`, or `<style>` tags.
 6. **`skins.json` Allowlisted Hosts**: `cssUrl` and `banner` must use `https://` on `crlyzd.github.io`, `raw.githubusercontent.com`, or `gist.githubusercontent.com`.
 
@@ -42,3 +42,4 @@ Every skin MUST pass the extension's `skinSanitizer.js` and `popup-skins-communi
 ## Workflow
 
 Whenever the user asks to create, edit, port, or validate a skin, activate the **`skin-creator`** skill at `.agents/skills/skin-creator/SKILL.md`.
+For machine-specific sibling paths (e.g. `flying-lyrics` on home vs. work PC), check `.agents/local/paths.md` (gitignored) first before falling back to `../flying-lyrics`.

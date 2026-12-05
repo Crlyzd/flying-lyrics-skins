@@ -17,8 +17,8 @@ const REPO_ROOT = path.resolve(__dirname, '..', '..', '..', '..');
 const SKINS_DIR = path.join(REPO_ROOT, 'skins');
 const SKINS_JSON_PATH = path.join(REPO_ROOT, 'skins.json');
 
-const MAX_CSS_BYTES = 65536;
-const MAX_DATA_URI_CHARS = 32768;
+const MAX_CSS_BYTES = 163840;
+const MAX_DATA_URI_CHARS = 98304;
 const MAX_BANNER_WARN_BYTES = 200 * 1024;
 const ALLOWED_HOSTS = new Set([
     'crlyzd.github.io',
@@ -56,7 +56,7 @@ function validateCssFile(skinId, cssPath) {
         errors.push('CSS file is empty.');
     }
     if (byteLength > MAX_CSS_BYTES) {
-        errors.push(`CSS size ${byteLength} bytes exceeds 64 KB (${MAX_CSS_BYTES} bytes) cap.`);
+        errors.push(`CSS size ${byteLength} bytes exceeds 160 KB (${MAX_CSS_BYTES} bytes) cap.`);
     }
 
     const nameMatch = rawCss.match(/\/\*\s*@name:\s*([^*\n\r]{1,48})\s*\*\//i);
@@ -91,7 +91,7 @@ function validateCssFile(skinId, cssPath) {
         }
         if (ALLOWED_DATA_URI_RE.test(inner) || ALLOWED_SVG_UTF8_RE.test(inner)) {
             if (inner.length > MAX_DATA_URI_CHARS) {
-                errors.push(`Inline data URI length (${inner.length} chars) exceeds 32 KB (${MAX_DATA_URI_CHARS} chars) cap.`);
+                errors.push(`Inline data URI length (${inner.length} chars) exceeds 96 KB (${MAX_DATA_URI_CHARS} chars) cap.`);
             }
             continue;
         }

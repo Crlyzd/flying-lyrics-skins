@@ -131,12 +131,12 @@ Complete reference of the Document PiP DOM shell (`skinDomBuilder.js`, `skinLyri
 
 ## 4. Sanitizer & Gallery Rules (`skinSanitizer.js` & `popup-skins-community.js`)
 
-- **Max CSS file size**: `65,536` bytes (64 KB).
+- **Max CSS file size**: `163,840` bytes (160 KB).
 - **Metadata comments**:
   - `/* @name: ... */` (1–48 chars)
   - `/* @author: ... */` (1–48 chars)
-  - `/* @preview: data:image/(jpeg|png|webp|svg+xml);base64,... */` (optional, <= 64 KB)
+  - `/* @preview: data:image/(jpeg|png|webp|svg+xml);base64,... */` (optional, <= 96 KB)
 - **`@import` allowlist**: Only `https://fonts.googleapis.com/css2?...`
-- **`url(...)` allowlist**: Only `https://fonts.googleapis.com/css2?...` or inline `data:image/(svg+xml|png|webp|jpeg)` <= `32,768` chars (32 KB).
+- **`url(...)` allowlist**: Only `https://fonts.googleapis.com/css2?...` or inline `data:image/(svg+xml|png|webp|jpeg)` <= `98,304` chars (96 KB).
 - **Blocked patterns**: `@charset`, `expression(`, `-moz-binding:`, `behavior:`, `<style`, `</style`.
 - **`skins.json` URL hosts**: `https://` on `crlyzd.github.io`, `raw.githubusercontent.com`, or `gist.githubusercontent.com`.

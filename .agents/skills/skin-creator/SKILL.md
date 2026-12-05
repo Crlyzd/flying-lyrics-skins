@@ -15,7 +15,7 @@ A step-by-step workflow to design, build, and validate standard W3C CSS skins fo
 - **Validator Script**: [validate-skin.mjs](./scripts/validate-skin.mjs) — zero-dependency Node.js validator matching `skinSanitizer.js` and `skins.json` rules.
 - **Starter Template**: [`../../../skin-template.css`](../../../skin-template.css).
 - **Live Example**: [`../../../skins/angels-of-delusion/angels-of-delusion.css`](../../../skins/angels-of-delusion/angels-of-delusion.css).
-- **Character-Portrait Patterns**: [character-portrait-patterns.md](./references/character-portrait-patterns.md) — WebP asset sizing, `left: auto` + `background-size: auto 98%` full-height portraits, contour-adaptive `margin-right` rows, and `960x536` banners.
+- **Character-Portrait Patterns**: [character-portrait-patterns.md](./references/character-portrait-patterns.md) — WebP asset sizing (`~900–1000px` sharp-YUV), unclipped `contain` full-height portraits (`left: 0; right: 0; top: 2%`), contour-adaptive `margin-right` rows, and `960x536` banners.
 
 ## Step-by-Step Workflow
 
@@ -40,7 +40,7 @@ Follow these rules while authoring `skins/<id>/<id>.css`:
   - Style `.fl-btn` states: `:hover`, `:active`, `:disabled`, `[aria-pressed="true"]`, `.is-active`, `.cc-active`.
   - Style `#sync-indicator` states: `.is-retrying`, `.is-synced`, `.is-missing`, `.is-failed`.
 - **Lyric States**: Differentiate `.fl-lyric-line.is-past`, `.fl-lyric-line.is-active`, and `.fl-lyric-line.is-future`.
-- **Inline Assets**: If embedding SVG/WebP patterns or icons via `url(...)`, keep each `data:image/...` URI **<= 32 KB** and total CSS **<= 64 KB**.
+- **Inline Assets**: If embedding SVG/WebP patterns or icons via `url(...)`, keep each `data:image/...` URI **<= 96 KB** and total CSS **<= 160 KB**.
 
 ### 4. Validate the Skin
 Run the validator from the repository root:
