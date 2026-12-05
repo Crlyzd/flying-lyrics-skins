@@ -103,6 +103,7 @@ Complete reference of the Document PiP DOM shell (`skinDomBuilder.js`, `skinLyri
 ## 3. State Classes & Body Attributes
 
 ### Body Attributes
+- `body[data-fl-state="playing|paused|waiting"]` — Current playback state synced on every render tick (`waiting` when no track is playing).
 - `body[data-fl-eco="true"]` — Eco Mode active; `skin-base.css` pauses animations and shortens transitions to `0.01ms`.
 - `body[data-fl-fluid="true"]` — Fluid Motion active; `skin-base.css` sets `scroll-behavior: smooth` on `.fl-lyrics-viewport` via `:where(body[data-fl-fluid="true"]) .fl-lyrics-viewport`.
 
@@ -111,6 +112,10 @@ Complete reference of the Document PiP DOM shell (`skinDomBuilder.js`, `skinLyri
 - `.is-synced` — Synced lyrics loaded
 - `.is-missing:not(.is-retrying)` — No synced lyrics found
 - `.is-failed` — Fetch error
+
+### Track Cover Art (`.fl-cover-art`)
+- `.is-empty` — Active when no track is playing, no artwork exists, or artwork failed to load (`src` attribute is removed). Defaults to a subtle centered music-note `background-image` at `opacity: 0.55`.
+- **Customizing / animating the placeholder**: Override `.fl-cover-art.is-empty` (or `body[data-fl-state="waiting"] .fl-cover-art`) with your own `background` / `background-image` (set `opacity: 1` and `background-size` if needed) plus CSS `@keyframes` animations, or `display: none` to hide it. Note that `#skin-cover-art` is an `<img>` element, so `::before` / `::after` pseudo-elements do not render on `.fl-cover-art` itself—attach extra overlay elements to `.fl-track-card` instead.
 
 ### Lyric Lines (`.fl-lyric-line`)
 - `.is-past` — Lines before the active line
