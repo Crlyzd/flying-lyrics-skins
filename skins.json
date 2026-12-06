@@ -34,6 +34,34 @@
       "author": "curlyzed",
       "cssUrl": "https://crlyzd.github.io/flying-lyrics-skins/skins/sunbringer-zzz-ivory/sunbringer-zzz-ivory.css",
       "banner": "https://crlyzd.github.io/flying-lyrics-skins/skins/sunbringer-zzz-ivory/banner.jpg"
+    },
+    {
+      "id": "phoenix-zzz",
+      "name": "Phoenix (ZZZ)",
+      "author": "curlyzed",
+      "cssUrl": "https://crlyzd.github.io/flying-lyrics-skins/skins/phoenix-zzz/phoenix-zzz.css",
+      "banner": "https://crlyzd.github.io/flying-lyrics-skins/skins/phoenix-zzz/banner.jpg"
+    },
+    {
+      "id": "phoenix-zzz-daydream",
+      "name": "Phoenix - Daydream Ivory",
+      "author": "curlyzed",
+      "cssUrl": "https://crlyzd.github.io/flying-lyrics-skins/skins/phoenix-zzz-daydream/phoenix-zzz-daydream.css",
+      "banner": "https://crlyzd.github.io/flying-lyrics-skins/skins/phoenix-zzz-daydream/banner.jpg"
+    },
+    {
+      "id": "phoenix-zzz-nirvana",
+      "name": "Phoenix - Nirvana Flare",
+      "author": "curlyzed",
+      "cssUrl": "https://crlyzd.github.io/flying-lyrics-skins/skins/phoenix-zzz-nirvana/phoenix-zzz-nirvana.css",
+      "banner": "https://crlyzd.github.io/flying-lyrics-skins/skins/phoenix-zzz-nirvana/banner.jpg"
+    },
+    {
+      "id": "phoenix-zzz-battery",
+      "name": "Phoenix - 1% Battery Pop",
+      "author": "curlyzed",
+      "cssUrl": "https://crlyzd.github.io/flying-lyrics-skins/skins/phoenix-zzz-battery/phoenix-zzz-battery.css",
+      "banner": "https://crlyzd.github.io/flying-lyrics-skins/skins/phoenix-zzz-battery/banner.jpg"
     }
   ]
 }
