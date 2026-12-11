@@ -62,6 +62,34 @@
       "author": "curlyzed",
       "cssUrl": "https://crlyzd.github.io/flying-lyrics-skins/skins/phoenix-zzz-battery/phoenix-zzz-battery.css",
       "banner": "https://crlyzd.github.io/flying-lyrics-skins/skins/phoenix-zzz-battery/banner.jpg"
+    },
+    {
+      "id": "vivian-zzz",
+      "name": "Vivian Banshee (ZZZ)",
+      "author": "curlyzed",
+      "cssUrl": "https://crlyzd.github.io/flying-lyrics-skins/skins/vivian-zzz/vivian-zzz.css",
+      "banner": "https://crlyzd.github.io/flying-lyrics-skins/skins/vivian-zzz/banner.jpg"
+    },
+    {
+      "id": "vivian-zzz-iris",
+      "name": "Vivian - Iris of the Shore",
+      "author": "curlyzed",
+      "cssUrl": "https://crlyzd.github.io/flying-lyrics-skins/skins/vivian-zzz-iris/vivian-zzz-iris.css",
+      "banner": "https://crlyzd.github.io/flying-lyrics-skins/skins/vivian-zzz-iris/banner.jpg"
+    },
+    {
+      "id": "vivian-zzz-prophecy",
+      "name": "Vivian - Potential Vision",
+      "author": "curlyzed",
+      "cssUrl": "https://crlyzd.github.io/flying-lyrics-skins/skins/vivian-zzz-prophecy/vivian-zzz-prophecy.css",
+      "banner": "https://crlyzd.github.io/flying-lyrics-skins/skins/vivian-zzz-prophecy/banner.jpg"
+    },
+    {
+      "id": "vivian-zzz-crimson",
+      "name": "Vivian - Violet Peach",
+      "author": "curlyzed",
+      "cssUrl": "https://crlyzd.github.io/flying-lyrics-skins/skins/vivian-zzz-crimson/vivian-zzz-crimson.css",
+      "banner": "https://crlyzd.github.io/flying-lyrics-skins/skins/vivian-zzz-crimson/banner.jpg"
     }
   ]
 }
