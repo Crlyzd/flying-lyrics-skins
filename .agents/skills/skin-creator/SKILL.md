@@ -20,11 +20,15 @@ A step-by-step workflow to design, build, and validate standard W3C CSS skins fo
 ## Step-by-Step Workflow
 
 ### 1. Clarify the Skin Brief
-Before writing CSS, confirm (or propose concise defaults for):
-- **Skin Name & ID**: Display name (`@name`) and kebab-case folder/file ID (e.g., `midnight-vinyl`).
-- **Author**: Handle for `/* @author: ... */`.
-- **Aesthetic & Palette**: Mood, colors (`--fl-bg`, `--fl-surface`, `--fl-border`, `--fl-accent`, active/inactive lyric colors), and Google Fonts v2 families.
-- **Layout & Features**: Standard vertical stack vs. custom CSS `order` / CSS Grid, decorative layers (`.fl-deco-1`, `.fl-deco-2`), and scroll style (smooth vs. instant/stepped).
+Before writing CSS:
+- **Research Character & Lore (Web Search)**: For any character-themed skin, always search the web for lore, faction, personality, abilities/weapons, quotes, outfits, colors, and motifs before designing.
+- **Inspect Existing Skins for a New Button Layout**: Check all existing skins in `skins/*/*.css` and design a **new button layout** (`.fl-controls-row`, `.fl-utility-row`, `.fl-controls-deck`, `.fl-btn-like`) that differs from all previous skins *(except palette variants of the same character)*.
+- **Inventory & Map Materials**: Inspect any provided `Plan/<Character>/` materials and specify which exact images/assets will be used and where (`.fl-deco-2`, `.fl-deco-1`, `.fl-cover-art.is-empty`, `.fl-brand::before`, `banner.jpg`).
+- **Confirm Concise Skin Details**:
+  - **Skin Name & ID**: Display name (`@name`) and kebab-case folder/file ID (e.g., `midnight-vinyl`).
+  - **Author**: Handle for `/* @author: ... */`.
+  - **Aesthetic & Palette**: Mood, colors (`--fl-bg`, `--fl-surface`, `--fl-border`, `--fl-accent`, active/inactive lyric colors), and Google Fonts v2 families.
+  - **Layout & Features**: Distinct button layout, CSS Grid/`order` structure, decorative layers (`.fl-deco-1`, `.fl-deco-2`), and scroll style (smooth vs. instant/stepped).
 
 ### 2. Scaffold the Skin Files
 1. Create `skins/<id>/<id>.css` starting from `skin-template.css` (or a clean structure with `@name` and `@author` headers).

@@ -31,6 +31,9 @@ Every skin MUST pass the extension's `skinSanitizer.js` and `popup-skins-communi
 
 ## Skin Design & Quality Standards
 
+- **Unique Button Layout Per Skin**: Always design a **new, distinct button layout** (`.fl-controls-row`, `.fl-utility-row`, `.fl-btn-like`, and `.fl-controls-deck` spatial geometry, ordering, and button shapes) that differs from **all previous skins** in `skins/`. Before planning or coding a new skin, inspect existing `skins/*/*.css` button layouts so no previous layout is repeated across different characters/themes *(theme/palette variants within the same character family may share their base skin's layout)*.
+- **Mandatory Web Research for Character Skins**: Whenever creating a character-themed skin, **always search the web** first for the character's lore, faction, personality, combat mechanics/abilities, signature weapons/items, quotes, outfits, official color palette, and visual motifs before designing or writing CSS.
+- **Document Planned Assets & Materials Upfront**: Before implementing a skin (especially when a `Plan/<Character>/` materials folder exists), inspect the available files (dimensions, alpha transparency, visual subjects) and explicitly tell the user **which exact images/materials will be used and where** in the skin.
 - **Use `:root` Tokens**: Override `--fl-bg`, `--fl-surface`, `--fl-border`, `--fl-accent`, `--fl-lyric-active`, and `--fl-lyric-inactive` so Quick Color Overrides in the popup work seamlessly.
 - **Respect User Preferences**:
   - `body[data-fl-eco="true"]` pauses animations/transitions; avoid relying on animations for essential visibility.
