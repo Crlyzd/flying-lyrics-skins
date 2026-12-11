@@ -46,3 +46,15 @@ Every skin MUST pass the extension's `skinSanitizer.js` and `popup-skins-communi
 
 Whenever the user asks to create, edit, port, or validate a skin, activate the **`skin-creator`** skill at `.agents/skills/skin-creator/SKILL.md`.
 For machine-specific sibling paths (e.g. `flying-lyrics` on home vs. work PC), check `.agents/local/paths.md` (gitignored) first before falling back to `../flying-lyrics`.
+
+### Grouped & Staged Git Commit Automation
+
+When the user asks for a commit message or asks to commit changes:
+1. **Inspect Status**: Run `git status -s` and inspect untracked/modified changes with `git diff`.
+2. **Similarity Grouping**: Group files by logical category/layer based on their semantic relationship (e.g. skin collection, gallery registry, agent rules/skills, tooling). Never lump unrelated changes across the entire repository into a single monolithic commit.
+3. **Stage by Group**: Stage each group separately using `git add <file1> <file2> ...`.
+4. **Two-Tier Commit Message Construction**:
+   - **Broad summary (Line 1)**: Concise overarching summary of the batch purpose.
+   - **Specific items (Body)**: Detailed per-file/per-feature bullet points documenting exact changes.
+5. **Execute Commits**: Run the commit command directly (e.g., `git commit -m "<broad summary>" -m "<detailed file bullets>"`) so the user does not have to type it manually.
+6. **Report**: Present the staged groups, commit hashes, and messages to the user for final review.
